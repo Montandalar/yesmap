@@ -1,1 +1,1 @@
-yesmap.radar (Enable radar) bool true
+yesmap.radar (Enable radar mode) bool true
